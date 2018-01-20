@@ -18,5 +18,7 @@
         Server Commands
 /scoreboard objectives add Deaths deathCount
 /scoreboard objectives setdisplay sidebar Deaths
+/scoreboard players reset Deaths
+/scoreboard players reset *
 
 ---		
