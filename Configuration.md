@@ -14,4 +14,9 @@
         Corpsecomplex corpsecomplex.cfg
 		enable inventory module = ture
 		enable soulbinding enchantment = ture
+
+        Server Commands
+/scoreboard objectives add Deaths deathCount
+/scoreboard objectives setdisplay sidebar Deaths
+
 ---		
