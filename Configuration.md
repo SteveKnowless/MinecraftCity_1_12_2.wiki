@@ -9,7 +9,9 @@
                         Memory = 4096
         Firewall Inbound
 		Port:25565
-        Lostcities
+        Lostcities general.cfg
 		deafaultProfile=chisel
-
+        Corpsecomplex corpsecomplex.cfg
+		enable inventory module = ture
+		enable soulbinding enchantment = ture
 ---		
