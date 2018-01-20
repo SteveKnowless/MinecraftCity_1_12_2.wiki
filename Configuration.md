@@ -9,5 +9,7 @@
                         Memory = 4096
         Firewall Inbound
 		Port:25565
+        Lostcities
+		deafaultProfile=chisel
 
 ---		
