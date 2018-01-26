@@ -23,4 +23,4 @@
 
 ---		
 
-Corpsecomplex corpsecomplex.cfg [a link](corpsecomplex.cfg)
+Corpsecomplex corpsecomplex.cfg [a link](MinecraftCity_1_12_2/blob/master/config/corpsecomplex.cfg)
