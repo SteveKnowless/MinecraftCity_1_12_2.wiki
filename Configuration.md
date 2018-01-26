@@ -23,4 +23,4 @@
 
 ---		
 
-Corpsecomplex corpsecomplex.cfg [a link](../corpsecomplex.cfg)
+Corpsecomplex corpsecomplex.cfg [a link](../config/corpsecomplex.cfg)
